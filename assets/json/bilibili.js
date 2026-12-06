@@ -1,6 +1,6 @@
 window.BILIBILI_SONGS = {
   "fid": 4207040106,
-  "updated_at": "2026-12-05T08:56:28.595Z",
+  "updated_at": "2026-12-06T08:44:06.831Z",
   "count": 1,
   "songs": [
     {
